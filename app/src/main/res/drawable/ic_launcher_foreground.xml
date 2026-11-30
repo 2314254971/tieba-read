@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  纸页气泡：圆角气泡 + 左下尾巴 + 两行文字。
+  四条子路径写在同一个 path 里，靠非零环绕规则把文字挖空：
+  气泡和尾巴顺时针，两条文字逆时针。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F6EFE0"
+        android:pathData="M37.8,25.92H70.2A9.72,9.72 0 0 1 79.92,35.64V57.24A9.72,9.72 0 0 1 70.2,66.96H37.8A9.72,9.72 0 0 1 28.08,57.24V35.64A9.72,9.72 0 0 1 37.8,25.92ZM37.26,58.32L52.38,64.8L32.94,78.3ZM38.88,38.34V42.66H69.12V38.34ZM38.88,49.14V53.46H57.24V49.14Z" />
+</vector>

@@ -1,0 +1,35 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Gradle / Android
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+local.properties
+**/.cxx/
+outputs/
+artifacts/
+
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+
+# Secrets
+.env
+.env.*
+account.json
+*.pem
+*.p12
+*.p8
+*.key
+
+# 本机签名与凭据，绝不入库
+keystore/
+signing/
